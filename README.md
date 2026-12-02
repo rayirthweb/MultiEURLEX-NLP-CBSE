@@ -4,7 +4,7 @@ The paper has this repository associated with it and includes the notebooks requ
 ## Run settings
 
 - **Platform:** Google Colab
-- **Processor:** TPU v5e-1
+- **Processor:** TPU v5e-1 , 2026.7
 - **Run `MultiEURLEX_setup.ipynb` first, on CPU.** This notebook downloads and
   prepares the MultiEURLEX dataset and saves it to Google Drive for the other notebooks to
   load. It does not work in a TPU/GPU runtime due to compatibility issues. It is to be run with a plain CPU runtime before
